@@ -58,6 +58,16 @@ function loopis_terms_local() {
                 'slug' => 'private',
             ],
         ],
+        'admin-tag' => [
+            [
+                'name' => '⚠️ Behöver tillsyn',
+                'slug' => 'notice',
+            ],
+                        [
+                'name' => '📌 Mail Tips',
+                'slug' => 'mail_tips',
+            ],
+        ],
 
     ];
 

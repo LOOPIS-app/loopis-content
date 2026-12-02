@@ -37,6 +37,19 @@ function loopis_tax_local() {
             'public'            => false,
         ],
 
+         'admin-tag' => [ 
+            'post_type' => 'post',
+            'slug' => 'admin-tag',
+            'name' => 'Admin Tags',
+            'hierarchical' => false, 
+            'show_ui'           => true,
+            'show_in_nav_menus' => false,
+            'show_admin_column' => true,
+            'show_tagcloud'     => false,
+            'public'            => false,
+        ],
+
+
         // Add more taxonomies here
     ];
 
